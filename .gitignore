@@ -1,0 +1,36 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mat
+*.slx.autosave
+*.slxc
+slprj/
+*.autosave
+
+# Code generation
+codegen/
+
+# Simulink
+*.slxc
+sccprj/
+*.slxc
+
+# Session info
+octave-workspace
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor backups
+*~
+*.swp
+*.swo
